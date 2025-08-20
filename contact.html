@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Greenfield Academy - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Contact Greenfield Academy</h1>
+        <nav>
+            <a href="home.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Personal Details Form</h2>
+            <form>
+                <fieldset>
+                    <legend>Personal Information:</legend>
+
+                    <label for="name">Name</label><br>
+                    <input type="text" id="name" name="name"><br>
+
+                    <label for="email">E-mail</label><br>
+                    <input type="email" id="email" name="email"><br>
+
+                    <label for="contact">Contact Number (This will be hidden)</label><br>
+                    <input type="password" id="contact" name="contact"><br>
+
+                    <label>Gender</label><br>
+                    <input type="radio" name="gender" value="female"> Female<br>
+                    <input type="radio" name="gender" value="male"> Male<br>
+
+                    <label>Favorite City</label><br>
+                    <input type="checkbox" name="city" value="Shirdi"> Shirdi<br>
+                    <input type="checkbox" name="city" value="Mumbai"> Mumbai<br>
+
+                    <input type="submit" value="Submit Personal Info">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Educational Information</legend>
+
+                    <label for="institute">Institute Name</label><br>
+                    <input type="text" id="institute" name="institute"><br>
+
+                    <label for="admission">Admission Date</label><br>
+                    <input type="date" id="admission" name="admission"><br>
+
+                    <label for="grade">Grade</label><br>
+                    <select name="grade" id="grade">
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select><br><br>
+
+                    <button type="submit">Submit Educational Info</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Greenfield Academy</p>
+    </footer>
+</body>
+
+</html>
